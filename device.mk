@@ -30,7 +30,6 @@ $(call soong_config_set,xiaomi_kona,variant_lib,//$(LOCAL_PATH):libvariant_xiaom
 
 # Overlays
 PRODUCT_PACKAGES += \
-    ApertureOverlayDevice \
     FrameworkResOverlayDevice \
     LineageSDKOverlayDevice \
     SettingsOverlayDevice \
@@ -49,3 +48,6 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Inherit from vendor blobs
 $(call inherit-product, vendor/xiaomi/apollon/apollon-vendor.mk)
+
+# MIUI Camera
+$(call inherit-product-if-exists, device/xiaomi/camera/miuicamera.mk)

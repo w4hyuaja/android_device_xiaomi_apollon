@@ -26,3 +26,7 @@ TARGET_RELEASETOOLS_EXTENSIONS := $(DEVICE_PATH)
 
 # Inherit from the proprietary version
 include vendor/xiaomi/apollon/BoardConfigVendor.mk
+
+# MiuiCamera VINTF compatibility matrix
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
+    device/xiaomi/camera/configs/vintf/misys_compatibility_matrix.xml

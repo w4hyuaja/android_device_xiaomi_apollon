@@ -51,3 +51,6 @@ $(call inherit-product, vendor/xiaomi/apollon/apollon-vendor.mk)
 
 # MIUI Camera
 $(call inherit-product-if-exists, device/xiaomi/miuicamera-sweet/device.mk)
+
+# MiuiCamera Global mode & watermark
+PRODUCT_PRODUCT_PROPERTIES += ro.product.mod_device=apollo_pro_global

@@ -50,4 +50,4 @@ PRODUCT_SOONG_NAMESPACES += \
 $(call inherit-product, vendor/xiaomi/apollon/apollon-vendor.mk)
 
 # MIUI Camera
-$(call inherit-product-if-exists, device/xiaomi/camera/miuicamera.mk)
+$(call inherit-product-if-exists, device/xiaomi/miuicamera-sweet/device.mk)
